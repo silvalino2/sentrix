@@ -1,0 +1,6 @@
+node_modules/
+.env
+*.log
+utils/data/users.json
+utils/data/sessions.json
+utils/data/activity-logs.json
